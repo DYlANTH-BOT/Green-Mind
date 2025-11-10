@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | GreenMind</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f9f6;
+      color: #222;
+    }
+    header {
+      background: #2f855a;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav {
+      background: #276749;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      font-weight: 600;
+    }
+    nav a:hover {
+      background: #38a169;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      padding: 30px;
+    }
+    h2 {
+      color: #2f855a;
+      border-left: 5px solid #2f855a;
+      padding-left: 10px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    label {
+      font-weight: 600;
+      color: #2f855a;
+    }
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #cbd5e0;
+      border-radius: 8px;
+      font-size: 15px;
+      resize: none;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #38a169;
+      box-shadow: 0 0 5px rgba(56,161,105,0.4);
+    }
+    button {
+      background: #2f855a;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover {
+      background: #38a169;
+    }
+    #message-box {
+      margin-top: 15px;
+      color: #2f855a;
+      font-weight: bold;
+    }
+    footer {
+      background: #2f855a;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GreenMind</h1>
+    <p>Circular Economy & Green Entrepreneurship</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="circular.html">Circular Economy</a>
+    <a href="green.html">Green Entrepreneurship</a>
+    <a href="innovations.html">Innovations</a>
+    <a href="contact.html" style="background:#38a169;">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Share your thoughts, ideas, or questions below — our team will reach out soon.</p>
+
+    <form id="contactForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+      <div id="message-box"></div>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 GreenMind Team — Contact & Collaboration
+  </footer>
+
+  <script>
+    // Simple JavaScript validation and confirmation
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const msg = document.getElementById("message").value.trim();
+      const box = document.getElementById("message-box");
+
+      if (!name || !email || !msg) {
+        box.style.color = "red";
+        box.textContent = "Please fill in all fields.";
+        return;
+      }
+
+      // success message
+      box.style.color = "#2f855a";
+      box.textContent = "✅ Thank you, " + name + "! Your message has been received.";
+
+      // clear form
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+</body>
+</html>

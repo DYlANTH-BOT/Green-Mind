@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circular Economy | GreenMind</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f9f6;
+      color: #222;
+    }
+    header {
+      background: #2f855a;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav {
+      background: #276749;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      font-weight: 600;
+    }
+    nav a:hover {
+      background: #38a169;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      padding: 30px;
+    }
+    h2 {
+      color: #2f855a;
+      border-left: 5px solid #2f855a;
+      padding-left: 10px;
+    }
+    p { line-height: 1.6; color: #444; }
+    ul { color: #444; line-height: 1.6; }
+    footer {
+      background: #2f855a;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    /* Diagram */
+    .diagram {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 30px 0;
+    }
+    .circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: #48bb78;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 16px;
+      position: relative;
+    }
+    .arrow {
+      font-size: 30px;
+      color: #2f855a;
+    }
+    @media(max-width:700px){
+      .diagram{flex-direction:column;}
+      .arrow{transform:rotate(90deg);}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GreenMind</h1>
+    <p>Circular Economy & Green Entrepreneurship</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="circular.html" style="background:#38a169;">Circular Economy</a>
+    <a href="green.html">Green Entrepreneurship</a>
+    <a href="innovations.html">Innovations</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h2>What is a Circular Economy?</h2>
+    <p>The <strong>Circular Economy</strong> is an economic model focused on minimizing waste and making the most of resources. It moves away from the traditional "take–make–dispose" system toward a more sustainable approach where materials are reused, repaired, or recycled.</p>
+
+    <div class="diagram">
+      <div class="circle">Reduce</div>
+      <div class="arrow">➜</div>
+      <div class="circle">Reuse</div>
+      <div class="arrow">➜</div>
+      <div class="circle">Recycle</div>
+    </div>
+
+    <h2>Key Principles</h2>
+    <ul>
+      <li><strong>Design Out Waste:</strong> Products should be designed to last longer and be easier to repair.</li>
+      <li><strong>Keep Materials in Use:</strong> Recycling, refurbishing, and sharing resources keeps value in the economy.</li>
+      <li><strong>Regenerate Natural Systems:</strong> Support renewable energy and responsible resource management.</li>
+    </ul>
+
+    <h2>Examples of Circular Practices</h2>
+    <ul>
+      <li>Using biodegradable packaging instead of plastic.</li>
+      <li>Repairing electronics rather than discarding them.</li>
+      <li>Collecting waste materials to make new products (e.g., recycled furniture, art, or clothing).</li>
+      <li>Implementing composting systems in schools and communities.</li>
+    </ul>
+
+    <h2>Benefits</h2>
+    <p>A circular economy reduces pollution, saves resources, creates jobs, and encourages innovation. By rethinking how we design, use, and reuse things, we can build a cleaner, more sustainable future for everyone.</p>
+  </div>
+
+  <footer>
+    © 2025 GreenMind Team — Circular Economy Awareness
+  </footer>
+</body>
+</html>
